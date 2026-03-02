@@ -1,4 +1,4 @@
-# SHL Assessment Recommendation System (GenAI Task)
+# SHL Assessment Recommendation System (GenAI Task ) by Geetanjali soni
 
 This project implements the **Option 1** take-home assignment described in the PDF:
 - Input: **natural language query** OR **job description text** OR **URL containing a JD**

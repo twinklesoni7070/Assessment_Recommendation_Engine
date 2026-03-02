@@ -1,0 +1,11 @@
+fastapi==0.115.6
+uvicorn[standard]==0.30.6
+pandas==2.2.2
+scikit-learn==1.5.1
+pydantic==2.8.2
+pydantic-settings==2.4.0
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.2.2
+# Optional (LLM query understanding). Only used if GEMINI_API_KEY is set.
+google-generativeai==0.8.3
